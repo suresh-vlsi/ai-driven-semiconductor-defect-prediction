@@ -1,0 +1,10 @@
+AMD Instinct MI300X VF
+PyTorch 2.15.0 + ROCm 10.2
+
+FP32 throughput: 120.00 TFLOPS
+TF32 throughput: 325.41 TFLOPS
+TF32 speedup: 2.71x
+
+Maximum absolute error: 0.269226
+Mean absolute error: 0.039329
+Relative Frobenius error: 0.00077013

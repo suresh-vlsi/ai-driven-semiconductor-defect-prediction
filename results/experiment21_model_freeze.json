@@ -1,0 +1,93 @@
+{
+  "experiment": 21,
+  "title": "Final Model Selection and Research Freeze",
+  "created_utc": "2026-12-31T08:05:42.111901+00:00",
+  "dataset": "UCI SECOM",
+  "primary_candidate": {
+    "configuration": "Top-200 Mutual Information + Extra Trees",
+    "features": 200,
+    "model": "ExtraTreesClassifier",
+    "parameters": {
+      "n_estimators": 300,
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "class_weight": "balanced"
+    },
+    "threshold_policy": "Select threshold by validation F1",
+    "evidence": {
+      "experiment10_pr_auc": {
+        "mean": 0.20721559053263744,
+        "std": 0.05759044969561625
+      },
+      "experiment10_roc_auc": {
+        "mean": 0.7548738782061986,
+        "std": 0.04134699457849659
+      },
+      "experiment12_pr_auc": {
+        "mean": 0.20307841517560424,
+        "std": 0.044998993852992504
+      },
+      "experiment12_roc_auc": {
+        "mean": 0.7394085262636854,
+        "std": 0.05531641736587931
+      },
+      "experiment12_precision": {
+        "mean": 0.17086487789767044,
+        "std": 0.05017014722573187
+      },
+      "experiment12_recall": {
+        "mean": 0.3852380952380952,
+        "std": 0.2357111935480545
+      },
+      "experiment12_f1": {
+        "mean": 0.2081444014417217,
+        "std": 0.06968019404474265
+      }
+    }
+  },
+  "compact_alternative": {
+    "configuration": "Consensus-80",
+    "evidence": {
+      "experiment10_pr_auc": {
+        "mean": 0.20752145178335304,
+        "std": 0.051096868005334514
+      },
+      "experiment10_roc_auc": {
+        "mean": 0.752476755222793,
+        "std": 0.042341106121483806
+      },
+      "experiment12_pr_auc": {
+        "mean": 0.1847871951411779,
+        "std": 0.04253983036740426
+      },
+      "experiment12_roc_auc": {
+        "mean": 0.7299325495155127,
+        "std": 0.05088763603012013
+      },
+      "experiment12_f1": {
+        "mean": 0.19449744381866876,
+        "std": 0.04772639167054254
+      }
+    }
+  },
+  "methodological_limitations": [
+    "Repeated cross-validation test folds overlap across repeats.",
+    "Experiment 12 inner stability analysis does not independently refit preprocessing inside every inner training fold.",
+    "Experiment 12 trains its classifier on the fit subset and uses a separate validation subset for threshold selection.",
+    "No independent external test dataset has been evaluated.",
+    "Experiment 18 uses a sensor list identified in earlier experiments and is exploratory."
+  ],
+  "software": {
+    "python": "3.14.4",
+    "numpy": "2.6.0",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0"
+  },
+  "sha256": {
+    "secom.data": "20f0e7ee434f7dcbae0eea9ffff009a2b57f42d6b0dc9a5bd4f00782c0a3374c",
+    "secom_labels.data": "126884cf453705c9e61a903fe906f0665a3b45ce3639e621edc5c93c89627e03",
+    "experiment10.py": "c0c36fb6c577816df1d3a6037d6936d347569aeb2fb1efb3998249a0de8bad0d",
+    "experiment12.py": "e570b291f4b84310fa4de37113443742047776f0e740aff485b1eb6c1e9a702b"
+  },
+  "status": "PROVISIONAL_RESEARCH_MODEL_SELECTION"
+}

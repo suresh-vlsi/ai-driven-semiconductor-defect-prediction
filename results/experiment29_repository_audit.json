@@ -1,0 +1,149 @@
+{
+  "experiment": 29,
+  "title": "Repository Integrity Audit",
+  "checks_total": 28,
+  "checks_passed": 28,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "check": "Documentation: README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Documentation: MODEL_CARD.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Documentation: requirements.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Documentation: .gitignore",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Dataset dimensions",
+      "status": "PASS",
+      "detail": "(1567, 590)"
+    },
+    {
+      "check": "Label dimensions",
+      "status": "PASS",
+      "detail": "(1567,)"
+    },
+    {
+      "check": "Class distribution",
+      "status": "PASS",
+      "detail": "PASS=1463, FAIL=104"
+    },
+    {
+      "check": "Missing sensor values",
+      "status": "PASS",
+      "detail": "41951"
+    },
+    {
+      "check": "Python syntax compilation",
+      "status": "PASS",
+      "detail": "27 scripts checked; 0 failures"
+    },
+    {
+      "check": "Top200 artifact exists",
+      "status": "PASS",
+      "detail": "secom_top200_final.joblib"
+    },
+    {
+      "check": "Top200 SHA-256",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Top200 load and metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consensus80 artifact exists",
+      "status": "PASS",
+      "detail": "secom_consensus80_final.joblib"
+    },
+    {
+      "check": "Consensus80 SHA-256",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consensus80 load and metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment21_model_selection_metrics.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment21_model_freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment22_strict_nested_cv.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment22_strict_nested_cv_summary.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment23_paired_comparison.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment24_model_manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment25_inference_smoke_test.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Result: experiment26_demo_predictions.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Prediction interface exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Virtual environment ignored",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Environment secrets ignored",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Python cache ignored",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Git repository initialized",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}
